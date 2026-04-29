@@ -83,7 +83,7 @@ class _LoginScreenState extends State<LoginScreen> {
     final theme = Theme.of(context);
 
     return Scaffold(
-      backgroundColor: AppTheme.surface,
+      backgroundColor: AppTheme.surfaceContainerLow,
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -98,7 +98,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     children: [
                       // Title
                       Text(
-                        'Login',
+                        'Sign In',
                         style: theme.textTheme.headlineMedium?.copyWith(
                           color: AppTheme.onSurface,
                         ),
@@ -201,7 +201,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             _GradientButton(
                               onPressed: _isLoading ? null : _onLoginPressed,
                               isLoading: _isLoading,
-                              label: 'Login',
+                              label: 'Sign In',
                             ),
                             const SizedBox(height: 40),
 
